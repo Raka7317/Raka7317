@@ -18,7 +18,7 @@
 
 ---
 
-<h1 align="center">👨‍💻 ABOUT ME</h1>
+<h1 align="center"> ABOUT ME</h1>
 
 <h2 align="center">AI / GenAI Engineer | Forward Deployed Engineer</h2>
 
@@ -67,7 +67,7 @@ Distributed systems, APIs, caching and event-driven architecture.
 
 ---
 
-<h1 align="center">🛡️ RESPONSIBLE AI — ENGINEERED IN, NOT BOLTED ON</h1>
+<h1 align="center"> RESPONSIBLE AI — ENGINEERED IN, NOT BOLTED ON</h1>
 
 <p align="center"><b>A model that performs well in a lab but silently degrades in production is not a reliable model.</b></p>
 
@@ -102,12 +102,12 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center">⚙️ TECH STACK & ENGINEERING EXPERTISE</h1>
+<h1 align="center"> TECH STACK & ENGINEERING EXPERTISE</h1>
 
 <div align="center">
 
 <h2> PROGRAMMING LANGUAGES</h2>
-<img src="https://skillicons.dev/icons?i=python,cpp,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 
@@ -203,7 +203,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h2> CloudOps Sentinel — Enterprise Incident Response Self-RAG Copilot</h2>
+<h2>🔹 CloudOps Sentinel — Enterprise Incident Response Self-RAG Copilot</h2>
 
 <p><b>Python | FastAPI | LangChain | LangGraph | OpenAI | Pinecone | SQLite | LangSmith | Jira | Slack | Docker</b></p>
 
@@ -218,7 +218,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h2> Hybrid Phishing URL Detection — DeepTCN, Meta-Stacking & Concept Drift</h2>
+<h2>🔹 Hybrid Phishing URL Detection — DeepTCN, Meta-Stacking & Concept Drift</h2>
 
 <p><b>Python | PyTorch | Scikit-learn | TF-IDF | Isolation Forest | SciPy</b></p>
 
@@ -234,7 +234,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h2> Student Mental Health Score Prediction</h2>
+<h2>🔹 Student Mental Health Score Prediction</h2>
 
 <p><b>Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | FastAPI</b></p>
 
@@ -248,7 +248,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center"> RESEARCH & PUBLICATIONS</h1>
+<h1 align="center">📚 RESEARCH & PUBLICATIONS</h1>
 
 <h2>Hybrid Phishing URL Detection — Deep Learning & Adaptive Concept Drift</h2>
 
