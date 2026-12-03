@@ -244,7 +244,7 @@ LangSmith tracing, prompt evaluation and monitoring for reliable AI application 
 - Designed multi-level RAG evaluation and regression testing across component, pipeline and application levels.
 - Focused on detecting regressions caused by model, prompt and pipeline changes.
 
-[🔗 GitHub Repository](https://github.com/Raka7317)
+[🔗 GitHub Repository]([https://github.com/Raka7317/CloudOps-Sentinel-Copilot](https://github.com/Raka7317/rag_evaluation))
 
 ---
 
@@ -259,7 +259,7 @@ LangSmith tracing, prompt evaluation and monitoring for reliable AI application 
 - Implemented bounded retries, SQLite incident memory and LangSmith observability.
 - Integrated Jira and Slack for incident-management workflows.
 
-[🔗 GitHub Repository](https://github.com/Raka7317)
+[🔗 GitHub Repository]([https://github.com/Raka7317](https://github.com/Raka7317/CloudOps-Sentinel-Copilot))
 
 ---
 
@@ -275,7 +275,7 @@ LangSmith tracing, prompt evaluation and monitoring for reliable AI application 
 - Integrated Page-Hinkley, ADWIN and DDM for real-time concept drift monitoring.
 - Designed an active-learning loop for adaptive retraining.
 
-[🔗 GitHub Repository](https://github.com/Raka7317)
+[🔗 GitHub Repository]([https://github.com/Raka7317](https://github.com/Raka7317/Research))
 
 ---
 
@@ -289,7 +289,7 @@ LangSmith tracing, prompt evaluation and monitoring for reliable AI application 
 - Applied RandomizedSearchCV for hyperparameter optimization.
 - Built an end-to-end ML pipeline with Joblib serialization and FastAPI prediction endpoints.
 
-[🔗 GitHub Repository](https://github.com/Raka7317)
+[🔗 GitHub Repository]([https://github.com/Raka7317](https://github.com/Raka7317/student-Mental-health-score-prediction))
 
 ---
 
