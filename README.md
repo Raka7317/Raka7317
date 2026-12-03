@@ -36,7 +36,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<h2>🎯 CORE FOCUS</h2>
+<h2> CORE FOCUS</h2>
 
 <h3>Agentic AI</h3>
 Multi-step workflows, LangGraph and tool-integrated AI applications.
@@ -50,7 +50,7 @@ Prompt injection detection, guardrails and evaluation.
 </td>
 <td width="50%" valign="top">
 
-<h2>🚀 CURRENT INTERESTS</h2>
+<h2> CURRENT INTERESTS</h2>
 
 <h3>Production AI Engineering</h3>
 Building reliable AI applications with FastAPI and cloud services.
@@ -75,25 +75,25 @@ Distributed systems, APIs, caching and event-driven architecture.
 <tr>
 <td width="50%" valign="top">
 
-<h2>🧠 Drift-Aware by Design</h2>
+<h2> Drift-Aware by Design</h2>
 Page-Hinkley, ADWIN and DDM monitoring for detecting prediction drift and supporting adaptive learning.
 
-<h2>👨‍💻 Human-in-the-Loop</h2>
+<h2> Human-in-the-Loop</h2>
 Uncertain predictions can enter an active-learning workflow where human feedback supports model improvement.
 
-<h2>📊 Real-World Evaluation</h2>
+<h2> Real-World Evaluation</h2>
 Model evaluation using cross-validation, performance metrics and out-of-distribution testing.
 
 </td>
 <td width="50%" valign="top">
 
-<h2>🔍 Transparent by Default</h2>
+<h2> Transparent by Default</h2>
 Emphasis on measurable evaluation, feature importance and interpretable signals.
 
-<h2>🔐 Security-First LLM Engineering</h2>
+<h2> Security-First LLM Engineering</h2>
 Research into prompt injection detection and safer LLM application design.
 
-<h2>📡 Observability as a Requirement</h2>
+<h2> Observability as a Requirement</h2>
 LangSmith tracing, prompt evaluation and workflow monitoring for AI applications.
 
 </td>
@@ -106,12 +106,12 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 <div align="center">
 
-<h2>💻 PROGRAMMING LANGUAGES</h2>
+<h2> PROGRAMMING LANGUAGES</h2>
 <img src="https://skillicons.dev/icons?i=python,cpp,js&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 
-<h2>🤖 MACHINE LEARNING & DEEP LEARNING</h2>
+<h2> MACHINE LEARNING & DEEP LEARNING</h2>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
@@ -120,7 +120,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
 
-<h2>🧠 GENERATIVE AI, NLP & AGENTIC AI</h2>
+<h2> GENERATIVE AI, NLP & AGENTIC AI</h2>
 <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
 <img src="https://img.shields.io/badge/LANGGRAPH-202020?style=for-the-badge" />
 <img src="https://img.shields.io/badge/OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
@@ -130,21 +130,21 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 <img src="https://img.shields.io/badge/MCP-6D28D9?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
 
-<h2>🔎 RAG & VECTOR SEARCH</h2>
+<h2> RAG & VECTOR SEARCH</h2>
 <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Vector_Search-5B4BDB?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Embeddings-00897B?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RAG_Evaluation-2563EB?style=for-the-badge" />
 
-<h2>⚡ BACKEND & FULL-STACK DEVELOPMENT</h2>
+<h2> BACKEND & FULL-STACK DEVELOPMENT</h2>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://skillicons.dev/icons?i=react,nodejs,express&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Alembic-333333?style=for-the-badge" />
 
-<h2>☁️ AWS & CLOUD INFRASTRUCTURE</h2>
+<h2> AWS & CLOUD INFRASTRUCTURE</h2>
 <img src="https://skillicons.dev/icons?i=aws&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
@@ -163,20 +163,20 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 <img src="https://img.shields.io/badge/ECR-FF9900?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Route_53-8C4FFF?style=for-the-badge" />
 
-<h2>🗄️ DATABASES & DATA ENGINEERING</h2>
+<h2> DATABASES & DATA ENGINEERING</h2>
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=dark" />
 <br/>
 <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
 
-<h2>🚀 DEVOPS & DEVELOPER TOOLS</h2>
+<h2> DEVOPS & DEVELOPER TOOLS</h2>
 <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" />
 
-<h2>🔐 AI SECURITY & EVALUATION</h2>
+<h2> AI SECURITY & EVALUATION</h2>
 <img src="https://img.shields.io/badge/LLM_Guardrails-8B5CF6?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Prompt_Injection_Detection-DC3545?style=for-the-badge" />
 <img src="https://img.shields.io/badge/LLM_Evaluation-00897B?style=for-the-badge" />
 
-<h2>🏗️ SYSTEM DESIGN</h2>
+<h2> SYSTEM DESIGN</h2>
 <img src="https://img.shields.io/badge/Distributed_Systems-334155?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Event--Driven_Architecture-334155?style=for-the-badge" />
 <img src="https://img.shields.io/badge/API_Gateway-334155?style=for-the-badge" />
@@ -188,9 +188,9 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center">🚀 FEATURED PROJECTS</h1>
+<h1 align="center"> FEATURED PROJECTS</h1>
 
-<h2>🔹 AI Knowledge Workspace — Enterprise SaaS RAG Platform</h2>
+<h2> AI Knowledge Workspace — Enterprise SaaS RAG Platform</h2>
 
 <p><b>Python | FastAPI | React | LangChain | LangGraph | PostgreSQL | Redis | FAISS | Docker | AWS</b></p>
 
@@ -203,7 +203,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h2>🔹 CloudOps Sentinel — Enterprise Incident Response Self-RAG Copilot</h2>
+<h2> CloudOps Sentinel — Enterprise Incident Response Self-RAG Copilot</h2>
 
 <p><b>Python | FastAPI | LangChain | LangGraph | OpenAI | Pinecone | SQLite | LangSmith | Jira | Slack | Docker</b></p>
 
@@ -218,7 +218,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h2>🔹 Hybrid Phishing URL Detection — DeepTCN, Meta-Stacking & Concept Drift</h2>
+<h2> Hybrid Phishing URL Detection — DeepTCN, Meta-Stacking & Concept Drift</h2>
 
 <p><b>Python | PyTorch | Scikit-learn | TF-IDF | Isolation Forest | SciPy</b></p>
 
@@ -234,7 +234,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h2>🔹 Student Mental Health Score Prediction</h2>
+<h2> Student Mental Health Score Prediction</h2>
 
 <p><b>Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | FastAPI</b></p>
 
@@ -248,7 +248,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center">📚 RESEARCH & PUBLICATIONS</h1>
+<h1 align="center"> RESEARCH & PUBLICATIONS</h1>
 
 <h2>Hybrid Phishing URL Detection — Deep Learning & Adaptive Concept Drift</h2>
 
@@ -263,7 +263,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center">💼 EXPERIENCE</h1>
+<h1 align="center"> EXPERIENCE</h1>
 
 <h2>Software Intern — Johnnette Technologies</h2>
 <p><b>July 2023 – December 2023</b></p>
@@ -275,7 +275,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center">🎓 EDUCATION</h1>
+<h1 align="center"> EDUCATION</h1>
 
 <h2>Vellore Institute of Technology — Vellore, India</h2>
 <p><b>M.Tech — Computer Science and Engineering (AI & ML)</b></p>
@@ -287,7 +287,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center">📊 GITHUB STATISTICS</h1>
+<h1 align="center"> GITHUB STATISTICS</h1>
 
 <div align="center">
 
@@ -307,7 +307,7 @@ LangSmith tracing, prompt evaluation and workflow monitoring for AI applications
 
 ---
 
-<h1 align="center">🤝 LET'S CONNECT</h1>
+<h1 align="center"> LET'S CONNECT</h1>
 
 <div align="center">
 
